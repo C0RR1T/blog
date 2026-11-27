@@ -13,12 +13,12 @@
     "generate-types": "wrangler types"
   },
   "dependencies": {
-    "@astrojs/cloudflare": "^14.3.1",
-    "@astrojs/mdx": "8.0.1",
+    "@astrojs/cloudflare": "14.4.9",
+    "@astrojs/mdx": "8.1.6",
     "@astrojs/rss": "^4.0.19",
-    "@astrojs/sitemap": "3.7.4",
+    "@astrojs/sitemap": "3.7.6",
     "@tailwindcss/vite": "^4.3.3",
-    "astro": "7.3.2",
+    "astro": "7.4.13",
     "sharp": "^0.35.0",
     "tailwindcss": "^4.3.3",
     "wrangler": "^4.130.0"
