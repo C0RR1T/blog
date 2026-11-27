@@ -2,6 +2,7 @@
 title: Decleration of AI Usage
 description: How I intend to use AI for this blog
 pubDate: "11 Sep 2026"
+hidden: true
 ---
 
 # Declaration of AI Usage
